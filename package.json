@@ -1,0 +1,20 @@
+{
+  "name": "crud-usuarios",
+  "version": "1.0.0",
+  "description": "CRUD de usuarios e enderecos",
+  "main": "main.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node main.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liassuo/crud-usuarios.git"
+  },
+  "author": "liassuo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/liassuo/crud-usuarios/issues"
+  },
+  "homepage": "https://github.com/liassuo/crud-usuarios#readme"
+}
